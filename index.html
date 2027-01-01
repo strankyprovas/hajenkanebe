@@ -89,6 +89,9 @@ nav.m a:hover{background:var(--krem2);color:var(--hned)}
 .intgal img:hover{transform:scale(1.02)}
 .intgal .big{grid-column:span 2;grid-row:span 2}
 @media(max-width:900px){.intgal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.intgal .big{grid-column:span 2}}
+.mastal{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:.7rem;margin-top:2rem}
+.mastal img{width:100%;height:460px;object-fit:cover;border-radius:12px}
+@media(max-width:700px){.mastal{grid-template-columns:1fr 1fr}.mastal img{height:270px}.mastal img:first-child{grid-column:span 2;height:330px}}
 .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem;margin-top:2.4rem}
 .gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;transition:.3s;cursor:pointer}
 .gal img:hover{transform:scale(1.025)}
@@ -201,6 +204,12 @@ footer a{color:#e8dfc6}
       <div class="k"><div class="k-h"><h3><span class="em">🐾</span>Mazlíčci vítáni</h3></div><p>Po předchozí domluvě — pes 250–450 Kč/noc, pelíšek s sebou.</p></div>
       <div class="k"><div class="k-h"><h3><span class="em">🐴</span>Koně na pastvině</h3></div><p>Koně k hájence patří — a od léta 2027 chystáme i vyjížďky.</p></div>
     </div>
+    <div class="mastal" data-r>
+      <img src="photos/mastal-1.jpg" alt="Společenská místnost s barem v bývalé koňské maštali, klenutý strop a výhled do krajiny" loading="lazy">
+      <img src="photos/mastal-2.jpg" alt="Bar a stoly pod klenbou ve společenské místnosti" loading="lazy">
+      <img src="photos/mastal-3.jpg" alt="Posezení u dřevěných stolů ve společenské místnosti" loading="lazy">
+    </div>
+    <p class="pozn center" style="margin-top:.8rem" data-r>Společenská místnost v bývalé koňské maštali.</p>
   </div>
 </section>
 
