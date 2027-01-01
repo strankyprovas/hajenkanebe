@@ -89,6 +89,16 @@ nav.m a:hover{background:var(--krem2);color:var(--hned)}
 .intgal img:hover{transform:scale(1.02)}
 .intgal .big{grid-column:span 2;grid-row:span 2}
 @media(max-width:900px){.intgal{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.intgal .big{grid-column:span 2}}
+.apt-t{font-size:1.65rem;text-align:center;margin:2.8rem 0 1rem}
+.apt-t+.intgal,.apt-t+.mastal{margin-top:0}
+.aptgal{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
+.aptgal img{width:100%;height:340px;object-fit:cover;border-radius:12px;display:block}
+.aptgal.prvni img:first-child{grid-column:span 2;object-position:50% 70%}
+.aptgal img,.mastal img,.intgal img{cursor:zoom-in}
+#zvetsi{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;margin:auto}
+#zvetsi::backdrop{background:rgba(20,26,20,.88)}
+#zvetsi img{display:block;max-width:96vw;max-height:94vh;border-radius:10px;cursor:zoom-out}
+@media(max-width:700px){.aptgal{grid-template-columns:1fr 1fr}.aptgal img{height:230px}.aptgal.prvni img:first-child{height:260px}.apt-t{font-size:1.4rem}}
 .mastal{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:.7rem;margin-top:2rem}
 .mastal img{width:100%;height:460px;object-fit:cover;border-radius:12px}
 @media(max-width:700px){.mastal{grid-template-columns:1fr 1fr}.mastal img{height:270px}.mastal img:first-child{grid-column:span 2;height:330px}}
@@ -187,6 +197,7 @@ footer a{color:#e8dfc6}
       <div class="k"><div class="k-h"><h3>Lípa</h3><span class="sub">3 lůžka · 1. patro</span></div><p>Útulný apartmán s výhledem na rybníček a staletou lípu před domem.</p></div>
       <div class="k"><div class="k-h"><h3>Louka</h3><span class="sub">2 lůžka · přízemí</span></div><p>Malý apartmán pro dva — tak akorát na romantický únik z města.</p></div>
     </div>
+    <h3 class="apt-t" data-r>Apartmán Hájenka</h3>
     <div class="intgal" data-r>
       <img class="big" src="photos/int-loznice.jpg" alt="Ložnice apartmánu Hájenka" loading="lazy">
       <img src="photos/int-kuchynka.jpg" alt="Kuchyňka s jídelním stolem" loading="lazy">
@@ -194,7 +205,23 @@ footer a{color:#e8dfc6}
       <img src="photos/int-posezeni.jpg" alt="Posezení v apartmánu" loading="lazy">
       <img src="photos/int-sprcha.jpg" alt="Sprchový kout" loading="lazy">
     </div>
-    <p class="pozn center" style="margin-top:.8rem" data-r>Nahlédněte dovnitř — na snímcích apartmán Hájenka.</p>
+    <h3 class="apt-t" data-r>Apartmán Nebe</h3>
+    <div class="aptgal prvni" data-r>
+      <img src="photos/nebe-1.jpg" alt="Apartmán Nebe, prostorná ložnice s manželskou postelí a lůžkem" loading="lazy">
+      <img src="photos/nebe-2.jpg" alt="Apartmán Nebe, ložnice s posezením" loading="lazy">
+      <img src="photos/nebe-3.jpg" alt="Apartmán Nebe, druhá ložnice s manželskou postelí" loading="lazy">
+      <img src="photos/nebe-4.jpg" alt="Apartmán Nebe, ložnice s výhledem na šumavské hřebeny" loading="lazy">
+      <img src="photos/nebe-5.jpg" alt="Apartmán Nebe, kuchyňka s jídelním stolem a výhledem" loading="lazy">
+      <img src="photos/nebe-6.jpg" alt="Apartmán Nebe, koupelna se sprchovým koutem" loading="lazy">
+      <img src="photos/nebe-7.jpg" alt="Apartmán Nebe, druhá koupelna" loading="lazy">
+    </div>
+    <h3 class="apt-t" data-r>Apartmán Lípa</h3>
+    <div class="aptgal" data-r>
+      <img src="photos/lipa-1.jpg" alt="Apartmán Lípa, pokoj se stolem a lůžky" loading="lazy">
+      <img src="photos/lipa-2.jpg" alt="Apartmán Lípa, pohled do pokoje s jídelním stolem" loading="lazy">
+      <img src="photos/lipa-3.jpg" alt="Apartmán Lípa, lůžka a kuchyňský kout" loading="lazy">
+      <img src="photos/lipa-4.jpg" alt="Apartmán Lípa, koupelna se sprchovým koutem" loading="lazy">
+    </div>
 
     <div class="kgrid c3" data-r>
       <div class="k"><div class="k-h"><h3><span class="em">🍳</span>Snídaně i polopenze</h3></div><p>Po domluvě snídaně, polopenze nebo snídaňové košíky až k apartmánu — ve spolupráci s Pensionem Hamrakoff.</p></div>
@@ -204,12 +231,12 @@ footer a{color:#e8dfc6}
       <div class="k"><div class="k-h"><h3><span class="em">🐾</span>Mazlíčci vítáni</h3></div><p>Po předchozí domluvě — pes 250–450 Kč/noc, pelíšek s sebou.</p></div>
       <div class="k"><div class="k-h"><h3><span class="em">🐴</span>Koně na pastvině</h3></div><p>Koně k hájence patří — a od léta 2027 chystáme i vyjížďky.</p></div>
     </div>
+    <h3 class="apt-t" data-r>Společenská místnost v bývalé maštali</h3>
     <div class="mastal" data-r>
       <img src="photos/mastal-1.jpg" alt="Společenská místnost s barem v bývalé koňské maštali, klenutý strop a výhled do krajiny" loading="lazy">
       <img src="photos/mastal-2.jpg" alt="Bar a stoly pod klenbou ve společenské místnosti" loading="lazy">
       <img src="photos/mastal-3.jpg" alt="Posezení u dřevěných stolů ve společenské místnosti" loading="lazy">
     </div>
-    <p class="pozn center" style="margin-top:.8rem" data-r>Společenská místnost v bývalé koňské maštali.</p>
   </div>
 </section>
 
@@ -307,5 +334,7 @@ setInterval(function(){document.querySelectorAll('[data-r]:not(.vis)').forEach(f
 document.getElementById('mnav').addEventListener('click',function(e){if(e.target.tagName==='A')this.classList.remove('open')});
 </script>
 <img src="https://strankyprovas.cz/track/d.php?s=penzion/hajenka-nebe" alt="" width="1" height="1" style="position:absolute;opacity:0" aria-hidden="true">
+<dialog id="zvetsi" aria-label="Zvětšená fotografie"><img src="" alt=""></dialog>
+<script>(function(){var d=document.getElementById('zvetsi'),o=d.querySelector('img');document.querySelectorAll('.intgal img,.aptgal img,.mastal img,.gal img').forEach(function(f){f.addEventListener('click',function(){o.src=f.src;o.alt=f.alt;if(d.showModal)d.showModal()})});d.addEventListener('click',function(){d.close()})})();</script>
 </body>
 </html>
