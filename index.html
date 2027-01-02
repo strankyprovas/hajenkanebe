@@ -94,11 +94,12 @@ nav.m a:hover{background:var(--krem2);color:var(--hned)}
 .aptgal{display:grid;grid-template-columns:repeat(4,1fr);gap:.7rem}
 .aptgal img{width:100%;height:340px;object-fit:cover;border-radius:12px;display:block}
 .aptgal.prvni img:first-child{grid-column:span 2;object-position:50% 70%}
+.aptgal.tri{grid-template-columns:repeat(3,1fr)}.aptgal.tri img{height:420px}
 .aptgal img,.mastal img,.intgal img{cursor:zoom-in}
 #zvetsi{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;margin:auto}
 #zvetsi::backdrop{background:rgba(20,26,20,.88)}
 #zvetsi img{display:block;max-width:96vw;max-height:94vh;border-radius:10px;cursor:zoom-out}
-@media(max-width:700px){.aptgal{grid-template-columns:1fr 1fr}.aptgal img{height:230px}.aptgal.prvni img:first-child{height:260px}.apt-t{font-size:1.4rem}}
+@media(max-width:700px){.aptgal{grid-template-columns:1fr 1fr}.aptgal img{height:230px}.aptgal.tri{grid-template-columns:1fr 1fr}.aptgal.tri img{height:230px}.aptgal.tri img:first-child{grid-column:span 2;height:300px}.aptgal.prvni img:first-child{height:260px}.apt-t{font-size:1.4rem}}
 .mastal{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:.7rem;margin-top:2rem}
 .mastal img{width:100%;height:460px;object-fit:cover;border-radius:12px}
 @media(max-width:700px){.mastal{grid-template-columns:1fr 1fr}.mastal img{height:270px}.mastal img:first-child{grid-column:span 2;height:330px}}
@@ -222,6 +223,12 @@ footer a{color:#e8dfc6}
       <img src="photos/lipa-3.jpg" alt="Apartmán Lípa, lůžka a kuchyňský kout" loading="lazy">
       <img src="photos/lipa-4.jpg" alt="Apartmán Lípa, koupelna se sprchovým koutem" loading="lazy">
     </div>
+    <h3 class="apt-t" data-r>Apartmán Louka</h3>
+    <div class="aptgal tri" data-r>
+      <img src="photos/louka-1.jpg" alt="Apartmán Louka, dvoulůžko, jídelní stůl a kuchyňka" loading="lazy">
+      <img src="photos/louka-2.jpg" alt="Apartmán Louka, postel a klenutá okna s výhledem do zeleně" loading="lazy">
+      <img src="photos/louka-3.jpg" alt="Apartmán Louka, koupelna se sprchovým koutem" loading="lazy">
+    </div>
 
     <div class="kgrid c3" data-r>
       <div class="k"><div class="k-h"><h3><span class="em">🍳</span>Snídaně i polopenze</h3></div><p>Po domluvě snídaně, polopenze nebo snídaňové košíky až k apartmánu — ve spolupráci s Pensionem Hamrakoff.</p></div>
@@ -249,7 +256,7 @@ footer a{color:#e8dfc6}
     <div class="gal" data-r>
       <img class="w2" src="photos/dron-udoli.jpg" alt="Hájenka Nebe z dronu — samota v lesích" loading="lazy">
       <img src="photos/kun.jpg" alt="Kůň na pastvině u hájenky" loading="lazy">
-      <img src="photos/veranda.jpg" alt="Prosklená veranda" loading="lazy">
+      <img src="photos/veranda-2.jpg" alt="Krytá veranda s dřevěným stolem a lavicemi" loading="lazy">
       <img src="photos/zapad-holubnik.jpg" alt="Západ slunce nad pastvinou" loading="lazy">
       <img src="photos/zima-dum.jpg" alt="Hájenka v zimě" loading="lazy">
       <img src="photos/vyhled-louka.jpg" alt="Výhled na šumavské louky" loading="lazy">
